@@ -22,3 +22,7 @@ If you enjoy it's content, feel free to reach out and talk about it !
 </div>
 
 [![Project showcase n°1](./images/AboutMe/Project01.png)](https://store.steampowered.com/app/4887440/Cooking_Carnage/?l=french)
+
+# My CV
+
+<iframe src="./resources/AboutMe/CV 2027 ADF.pdf" width="100%" height="600px"></iframe>
