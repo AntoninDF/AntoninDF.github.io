@@ -5,7 +5,8 @@
 This page is not so much about presenting triplanar blending, since it's been explained by so many people already. But in short, it's a way to quickly project a texture onto 3D geometry without needing to unwrap it's UVs first. Instead, it uses the fragment's position and normal to determine where to sample the texture and from which angle.
 For more details, [Ben Golus](https://bgolus.medium.com/) (a great technical artist and graphics programmer) wrote [this paper](https://bgolus.medium.com/normal-mapping-for-a-triplanar-shader-10bf39dca05a) on the subject.
 
-<center><img src="../../images/TriplanarBlendingNodes/TriplanarExamples.png" alt="Examples of triplanar projection in Unity" height="400"/></center>
+![Examples of triplanar projection in Unity](../../images/TriplanarBlendingNodes/TriplanarExamples.png)
+
 
 ## The problem I try to solve
 
@@ -29,13 +30,13 @@ The solution is actually quite simple. We have to **generate 3 different UV coor
 
 To generate the 3 UV coordinates, we simply take an input position XYZ, and output separately ZY, XZ and XY. The input position defaults to the world position to ensure ease of use and for the effect to be applied the same way on every object by default. We also provide tiling and offset controls by default in case we want to specify these uniformly accross the 3 texture coordinates. Of course we can still control them individually afterwards. The offset parameter isn't often needed, but it doesn't cost much to add it for some specific use cases.
 
-<img src="../../images/TriplanarBlendingNodes/TriplanarUVContent.png" alt="The subgraph responsible for generating the 3 UV coordinates">
+![The subgraph responsible for generating the 3 UV coordinates](../../images/TriplanarBlendingNodes/TriplanarUVContent.png)
 
 ## Blending the effects
 
 Once we've used the given UV coordinates to generate our effect, we should get 3 corresponding color values. Just like with classic triplanar blending, we use the normal vector and blending factor (here named "Sharpness") to control the blending.
 
-<img src="../../images/TriplanarBlendingNodes/TriplanarBlenderInputs.png" alt="A close look at the inputs for the triplanar blender subgraph">
+![A close look at the inputs for the triplanar blender subgraph](../../images/TriplanarBlendingNodes/TriplanarBlenderInputs.png)
 
 To blend everything, we use a standard method. We multiply each color by a factor, say O (for opacity), and sum them together.
 To compute O, we take the normal and proceed like so :
@@ -48,6 +49,9 @@ To compute O, we take the normal and proceed like so :
 The output is the final blended value
 
 ![The content of the triplanar blender subgraph's content](../../images/TriplanarBlendingNodes/TriplanarBlenderContent.png)
+
+_Note that the "Branch on input connection" node requires that the given property enables custom binding. A custom label can be provided to indicate the expected data_
+![Subgraph property custom binding](../../images/TriplanarBlendingNodes/UseCustomBinding.png)
 
 ## How to generate the effect
 

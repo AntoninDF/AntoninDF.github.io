@@ -1,3 +1,5 @@
+<img src="./images/AboutMe/Banner.png"  alt="Banner">
+
 # About me
 
 I'm a french technical artist and game developper !
@@ -10,7 +12,13 @@ If you enjoy it's content, feel free to reach out and talk about it !
 
 ♡
 
+<div style="display: flex; justify-content: space-between; align-items: center;">
+  <a href="https://www.artstation.com/tonindc" style="width: 48%;">
+    <img src="./images/AboutMe/ArtstationLink.png" alt="Artstation link">
+  </a>
+  <a href="https://github.com/AntoninDF" style="width: 48%; ">
+    <img src="./images/AboutMe/GitLink.png" alt="GitHub link">
+  </a>
+</div>
 
-[![Artstation link](./images/AboutMe/ArtstationLink.png)](https://www.artstation.com/tonindc)
-
-[![GitHub link](./images/AboutMe/GitLink.png)](https://github.com/AntoninDF)
+[![Project showcase n°1](./images/AboutMe/Project01.png)](https://store.steampowered.com/app/4887440/Cooking_Carnage/?l=french)
