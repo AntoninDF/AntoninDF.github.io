@@ -1,14 +1,10 @@
-# Modelular
-
 ![Modelular banner image](../../images/Modelular/ModelularBanner.png)
 
-!["Made with Unity" logo](../../images/Modelular/MadeWithUnity.png)
+<center><iframe width="720" height="415"
+src="https://www.youtube.com/embed/Gwh0HKWGdIw">
+</iframe></center>
 
-<center> 
-	<a href="https://www.artstation.com/artwork/6L9ZLr">
-	<img src="../../images/Modelular/Miniature.png" alt="Modelular's artstation post's cover image" height="400">
-	</a>
-</center>
+!["Made with Unity" logo](../../images/Modelular/MadeWithUnity.png)
 
 ## What is Modelular ?
 
@@ -140,3 +136,12 @@ And finally, if I could, and if I really had the time, I'd do the following
 - **Rewrite Modelular** from scratch, **in C++** rather than C# **for finer memory management**
 - Making it portable to any engine or software by embedding it in a **Dynamic Link Library (DLL)** with it's own Application Programming Interface (API)
 - Make better use of **data-oriented programming**, and taking advantage of **SIMD architecture** for improved performance.
+
+
+## Find it on Artstation
+
+<center> 
+	<a href="https://www.artstation.com/artwork/6L9ZLr">
+	<img src="../../images/Modelular/Miniature.png" alt="Modelular's artstation post's cover image" height="400">
+	</a>
+</center>
