@@ -13,7 +13,7 @@ If you enjoy it's content, feel free to reach out and talk about it !
 ♡
 
 <div style="display: flex; justify-content: space-between; align-items: center;">
-  <a href="https://www.artstation.com/tonindc" style="width: 48%;">
+  <a href="https://antonindf.artstation.com/" style="width: 48%;">
     <img src="./images/AboutMe/ArtstationLink.png" alt="Artstation link">
   </a>
   <a href="https://github.com/AntoninDF" style="width: 48%; ">
