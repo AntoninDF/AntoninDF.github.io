@@ -38,6 +38,11 @@ Let's add a material modifier, and a UV tiling modifier :
 
 ![GIF showing how modifiers can be added to modify the mesh](../../images/Modelular/ModifiersExample.gif)
 
+**Watch how different primitives can be configured to suit specific needs**
+<center><iframe width="720" height="415"
+src="https://www.youtube.com/embed/ObpXGyotW0Q">
+</iframe></center>
+
 ### Exploring possibilities
 
 Although the set of modifiers is limited for now, there still is the possibility to generate interesting and/or useful shapes.
